@@ -15,6 +15,7 @@ dist/
 .claude/skills/*
 !.claude/skills/community-sweep/
 !.claude/skills/find-skills/
+!.claude/skills/playwright-cli/
 .claude/plans/
 .claude/worktrees/
 plugin/data/
